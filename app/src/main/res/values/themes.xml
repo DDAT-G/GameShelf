@@ -1,0 +1,12 @@
+<resources>
+    <style name="Theme.GameShelf" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">#5147AD</item><item name="colorPrimaryVariant">#3B3286</item>
+        <item name="colorOnPrimary">#FFFFFF</item><item name="colorSecondary">#5147AD</item>
+        <item name="android:windowBackground">#F5F4FA</item><item name="android:statusBarColor">#282343</item>
+        <item name="android:navigationBarColor">#282343</item><item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item><item name="android:forceDarkAllowed">false</item>
+        <item name="android:windowActionModeOverlay">true</item><item name="android:textColorPrimary">#242239</item>
+        <item name="android:textColorSecondary">#66627A</item><item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#242239</item><item name="android:colorBackground">#F5F4FA</item>
+    </style>
+</resources>

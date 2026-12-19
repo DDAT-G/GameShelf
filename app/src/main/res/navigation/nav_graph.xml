@@ -1,0 +1,17 @@
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/nav_graph" app:startDestination="@id/gameListFragment">
+    <fragment android:id="@+id/gameListFragment" android:name="com.example.gameshelf.ui.GameListFragment" android:label="게임 목록">
+        <action android:id="@+id/list_to_detail" app:destination="@id/gameDetailFragment"/>
+        <action android:id="@+id/list_to_form" app:destination="@id/gameFormFragment"/>
+    </fragment>
+    <fragment android:id="@+id/gameDetailFragment" android:name="com.example.gameshelf.ui.GameDetailFragment" android:label="게임 상세">
+        <argument android:name="gameId" app:argType="long"/>
+        <action android:id="@+id/detail_to_form" app:destination="@id/gameFormFragment"/>
+        <action android:id="@+id/detail_to_records" app:destination="@id/gameRecordFragment"/>
+    </fragment>
+    <fragment android:id="@+id/gameFormFragment" android:name="com.example.gameshelf.ui.GameFormFragment" android:label="게임 등록/수정">
+        <argument android:name="gameId" app:argType="long" android:defaultValue="0L"/>
+    </fragment>
+    <fragment android:id="@+id/gameRecordFragment" android:name="com.example.gameshelf.ui.GameRecordFragment" android:label="기록 관리">
+        <argument android:name="gameId" app:argType="long"/>
+    </fragment>
+</navigation>
